@@ -48,7 +48,8 @@ mongoose.connect(mongoUri)
 
 // uses of routes
 
-app.use('/auth', AuthRoute);
-app.use('/user', UserRoute);
-app.use('/post', PostRoute);
-app.use('/upload', UploadRoute);
+app.use('/api/auth', AuthRoute);
+app.use('/api/user', UserRoute);
+app.use('/api/post', PostRoute);
+app.use('/api/upload', UploadRoute);
+
